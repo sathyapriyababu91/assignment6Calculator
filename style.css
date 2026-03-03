@@ -1,0 +1,49 @@
+.container{
+    width: 400px;
+    background-color: #73ca78;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 15px;
+    border: 8px solid #8d6e63;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+}
+input{
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+.subject{
+    margin-bottom: 10px;
+}
+button{
+    padding: 10px 20px;
+    background-color: #ffeb3b;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: rgb(24, 180, 207);
+}
+.result{
+    margin-top: 20px;
+    font-weight: bold;
+}
+.pass{
+    color: green;
+    font-weight: bold;
+}
+.fail{
+    color: red;
+    font-weight: bold;
+}
+.A { color: green; }
+.B { color: blue; }
+.C { color: orange; }
+.F { color: red; }
